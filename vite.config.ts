@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/Math-Quest-Element-Match-Academy/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
