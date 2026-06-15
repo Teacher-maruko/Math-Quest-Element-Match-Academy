@@ -35,7 +35,7 @@ export interface MathQuestion {
 export type ElementType = 'fire' | 'water' | 'wood' | 'thunder' | 'crystal' | 'star';
 
 export const ELEMENT_INFO: Record<ElementType, { name: string; symbol: string; color: string; bg: string }> = {
-  fire: { name: '火元素', symbol: '🔥', color: 'text-red-500', bg: 'bg-red-100 hover:bg-red-200Border border-red-300' },
+  fire: { name: '火元素', symbol: '🔥', color: 'text-red-500', bg: 'bg-red-100 hover:bg-red-200 border border-red-300' },
   water: { name: '水元素', symbol: '💧', color: 'text-blue-500', bg: 'bg-blue-100 hover:bg-blue-200 border border-blue-300' },
   wood: { name: '木元素', symbol: '🌱', color: 'text-green-500', bg: 'bg-green-100 hover:bg-green-200 border border-green-300' },
   thunder: { name: '雷元素', symbol: '⚡', color: 'text-yellow-500', bg: 'bg-yellow-100 hover:bg-yellow-200 border border-yellow-300' },
