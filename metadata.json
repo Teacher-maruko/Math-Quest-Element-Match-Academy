@@ -1,0 +1,6 @@
+{
+  "name": "數字魔法學院：元素消消樂",
+  "description": "專為臺灣國小學生設計的數學冒險RPG三消消消樂遊戲，結合十二領域對應、智能AI自製出題、魔法隨行神寵、教師教學後台、無限題庫及成就晉階榜等教育功能！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
