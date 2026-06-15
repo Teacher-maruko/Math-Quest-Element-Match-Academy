@@ -3,123 +3,123 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { Chapter } from '../types';
+import { Chapter, Pet, Achievement, Monster } from '../types';
 
 export const CHAPTERS: Chapter[] = [
   {
     id: 1,
-    name: '第一章：史萊姆草原',
-    description: '綠意盎然的草原，居住著各種初階的數字史萊姆。答對數學題，消除元素結晶，擊敗牠們吧！',
-    bgGradient: 'from-green-100 to-emerald-200 border-green-300',
-    textColor: 'text-emerald-800',
+    name: '第一章 - 史萊姆草原',
+    description: '初級新生的冒險地點，與友善的史萊姆怪物對戰，學習基礎數學加減法。',
+    bgGradient: 'from-green-200 to-green-100',
+    textColor: 'text-green-800',
     levels: [
       {
         levelNum: 1,
-        name: '草原入口：綠色小可愛',
+        name: '綠色史萊姆',
         monster: {
-          id: 'm_1_1',
-          name: 'Q彈加法史萊姆',
-          hp: 120,
-          maxHp: 120,
-          goldReward: 20,
-          xpReward: 30,
+          id: 'monster_slime_1',
+          name: '綠色史萊姆',
+          hp: 30,
+          maxHp: 30,
+          goldReward: 50,
+          xpReward: 100,
           avatar: '🟢',
-          skillName: '跳躍撞擊',
-          skillText: '對玩家造成 10 點傷害。',
+          skillName: '黏液噴射',
+          skillText: '發射黏液攻擊',
           isBoss: false,
           elementWeakness: 'fire'
         }
       },
       {
         levelNum: 2,
-        name: '草原深處：粉紅干擾',
+        name: '藍色史萊姆',
         monster: {
-          id: 'm_1_2',
-          name: '黏糊減法史萊姆',
-          hp: 180,
-          maxHp: 180,
-          goldReward: 35,
-          xpReward: 45,
-          avatar: '🔴',
-          skillName: '黏液纏繞',
-          skillText: '玩家下回合消除消除獲得的魔力減半。',
+          id: 'monster_slime_2',
+          name: '藍色史萊姆',
+          hp: 45,
+          maxHp: 45,
+          goldReward: 75,
+          xpReward: 150,
+          avatar: '🔵',
+          skillName: '凍結液',
+          skillText: '冷凍敵人',
           isBoss: false,
-          elementWeakness: 'water'
+          elementWeakness: 'fire'
         }
       },
       {
         levelNum: 3,
-        name: '草原奇遇：巨型考驗',
+        name: '草原之王 - 紅色史萊姆首領',
         monster: {
-          id: 'm_1_3',
-          name: '國王史萊姆【魔王】',
-          hp: 350,
-          maxHp: 350,
-          goldReward: 100,
-          xpReward: 150,
-          avatar: '👑',
-          skillName: '泰山壓頂',
-          skillText: '每 3 回合造成 40 點高額傷害。手下敗將！',
+          id: 'monster_slime_boss',
+          name: '紅色史萊姆首領',
+          hp: 80,
+          maxHp: 80,
+          goldReward: 200,
+          xpReward: 400,
+          avatar: '🔴',
+          skillName: '爆炸黏液',
+          skillText: '強力的爆炸攻擊',
           isBoss: true,
-          elementWeakness: 'wood'
+          elementWeakness: 'water'
         }
       }
     ]
   },
   {
     id: 2,
-    name: '第二章：數字森林',
-    description: '茂密的魔力樹林，光斑在草地上跳躍。傳説森林深處藏有用乘法與除法鎖起來的古老寶箱。',
-    bgGradient: 'from-emerald-100 to-teal-200 border-teal-300',
-    textColor: 'text-teal-800',
+    name: '第二章 - 數字森林',
+    description: '進階冒險，遇見各式妖精與森林怪物，磨練乘除法技能。',
+    bgGradient: 'from-emerald-300 to-teal-200',
+    textColor: 'text-emerald-900',
     levels: [
       {
         levelNum: 1,
-        name: '森林小徑：樹皮守衛',
+        name: '野生精靈',
         monster: {
-          id: 'm_2_1',
-          name: '乘法野菇精',
-          hp: 250,
-          maxHp: 250,
-          goldReward: 50,
-          xpReward: 70,
-          avatar: '🍄',
-          skillName: '孢子煙霧',
-          skillText: '蒙蔽玩家視線，造成 20 點傷害。',
+          id: 'monster_sprite_1',
+          name: '野生精靈',
+          hp: 50,
+          maxHp: 50,
+          goldReward: 80,
+          xpReward: 180,
+          avatar: '🧚',
+          skillName: '魔法箭',
+          skillText: '射出魔法箭',
+          isBoss: false,
+          elementWeakness: 'wood'
+        }
+      },
+      {
+        levelNum: 2,
+        name: '樹妖',
+        monster: {
+          id: 'monster_treant_1',
+          name: '樹妖',
+          hp: 65,
+          maxHp: 65,
+          goldReward: 120,
+          xpReward: 250,
+          avatar: '🌲',
+          skillName: '藤蔓纏繞',
+          skillText: '用藤蔓纏繞敵人',
           isBoss: false,
           elementWeakness: 'fire'
         }
       },
       {
-        levelNum: 2,
-        name: '迷霧林地：雷擊地帶',
-        monster: {
-          id: 'm_2_2',
-          name: '雷電飛鼠',
-          hp: 300,
-          maxHp: 300,
-          goldReward: 65,
-          xpReward: 90,
-          avatar: '🐿️',
-          skillName: '十萬伏特',
-          skillText: '發射雷電，隨機干擾元素棋盤。造成 25 點傷害。',
-          isBoss: false,
-          elementWeakness: 'crystal'
-        }
-      },
-      {
         levelNum: 3,
-        name: '遠古巨樹：森林守護者',
+        name: '森林之心 - 古樹首領',
         monster: {
-          id: 'm_2_3',
-          name: '千年巨螯樹妖【魔王】',
-          hp: 550,
-          maxHp: 550,
-          goldReward: 180,
-          xpReward: 250,
+          id: 'monster_forest_boss',
+          name: '古樹首領',
+          hp: 120,
+          maxHp: 120,
+          goldReward: 350,
+          xpReward: 600,
           avatar: '🌳',
-          skillName: '根鬚纏繞',
-          skillText: '束縛玩家，造成 60 點傷害，並封鎖火元素一回合！',
+          skillName: '根系掌控',
+          skillText: '控制整片森林',
           isBoss: true,
           elementWeakness: 'fire'
         }
@@ -128,178 +128,178 @@ export const CHAPTERS: Chapter[] = [
   },
   {
     id: 3,
-    name: '第三章：幾何神殿',
-    description: '宏偉的白色石柱與等寬線條，這裡的雕像都代表著角度、面積與空間的秘密！',
-    bgGradient: 'from-blue-100 to-indigo-200 border-indigo-300',
-    textColor: 'text-indigo-800',
+    name: '第三章 - 火山熔岩洞',
+    description: '高級挑戰區域，面對熾烈的火焰怪物，鍛煉分數與小數知識。',
+    bgGradient: 'from-orange-400 to-red-300',
+    textColor: 'text-red-900',
     levels: [
       {
         levelNum: 1,
-        name: '神殿迴廊：石雕甦醒',
+        name: '火焰小怪',
         monster: {
-          id: 'm_3_1',
-          name: '幾何三角石獅',
-          hp: 380,
-          maxHp: 380,
-          goldReward: 80,
-          xpReward: 120,
-          avatar: '🦁',
-          skillName: '三角咆哮',
-          skillText: '造成 30 點傷害。',
+          id: 'monster_fire_1',
+          name: '火焰小怪',
+          hp: 55,
+          maxHp: 55,
+          goldReward: 100,
+          xpReward: 220,
+          avatar: '🔥',
+          skillName: '火球術',
+          skillText: '發射火球',
           isBoss: false,
           elementWeakness: 'water'
         }
       },
       {
         levelNum: 2,
-        name: '光線密室：折射棱鏡',
+        name: '熔岩魔狼',
         monster: {
-          id: 'm_3_2',
-          name: '稜鏡傀儡',
-          hp: 420,
-          maxHp: 420,
-          goldReward: 95,
-          xpReward: 150,
-          avatar: '💎',
-          skillName: '七彩射線',
-          skillText: '產生棱光，隨機重置 3 顆消除道具。造成 35 點傷害。',
+          id: 'monster_lavaWolf_1',
+          name: '熔岩魔狼',
+          hp: 80,
+          maxHp: 80,
+          goldReward: 150,
+          xpReward: 320,
+          avatar: '🐺',
+          skillName: '熔岩咆哮',
+          skillText: '強力的熔岩攻擊',
           isBoss: false,
-          elementWeakness: 'thunder'
+          elementWeakness: 'water'
         }
       },
       {
         levelNum: 3,
-        name: '神殿核心：神聖審判',
+        name: '火山之王 - 烈焰龍',
         monster: {
-          id: 'm_3_3',
-          name: '正八面體守護者【魔王】',
-          hp: 800,
-          maxHp: 800,
-          goldReward: 300,
-          xpReward: 400,
-          avatar: '🤖',
-          skillName: '絕對幾何矩陣',
-          skillText: '釋放等角光炮，造成 80 點高額傷害。必須精準解答！',
+          id: 'monster_firedragon_boss',
+          name: '烈焰龍',
+          hp: 150,
+          maxHp: 150,
+          goldReward: 500,
+          xpReward: 800,
+          avatar: '🐉',
+          skillName: '烈焰吐息',
+          skillText: '無敵的龍火攻擊',
           isBoss: true,
-          elementWeakness: 'star'
+          elementWeakness: 'water'
         }
       }
     ]
   },
   {
     id: 4,
-    name: '第四章：分數洞窟',
-    description: '晶瑩剔透的鐘乳石洞，閃爍著比例與分割的光芒。這裡所有事物都要「等分」才能看清真面目。',
-    bgGradient: 'from-cyan-100 to-sky-200 border-sky-300',
-    textColor: 'text-sky-800',
+    name: '第四章 - 冰雪領地',
+    description: '極寒區域，冰雪元素怪物等待挑戰，熟練幾何與應用題。',
+    bgGradient: 'from-blue-300 to-cyan-200',
+    textColor: 'text-blue-950',
     levels: [
       {
         levelNum: 1,
-        name: '洞窟入口：寒風刺骨',
+        name: '冰雪地精',
         monster: {
-          id: 'm_4_1',
-          name: '半截幽靈',
-          hp: 500,
-          maxHp: 500,
-          goldReward: 120,
-          xpReward: 180,
-          avatar: '👻',
-          skillName: '靈魂分割',
-          skillText: '對玩家造成當前 1/4 剩餘血量的傷害。',
+          id: 'monster_ice_1',
+          name: '冰雪地精',
+          hp: 50,
+          maxHp: 50,
+          goldReward: 100,
+          xpReward: 240,
+          avatar: '❄️',
+          skillName: '冰針術',
+          skillText: '射出冰針',
           isBoss: false,
-          elementWeakness: 'star'
+          elementWeakness: 'fire'
         }
       },
       {
         levelNum: 2,
-        name: '深淵之上：脆弱冰橋',
+        name: '冰霜巨人',
         monster: {
-          id: 'm_4_2',
-          name: '寒冰蝙蝠',
-          hp: 550,
-          maxHp: 550,
-          goldReward: 140,
-          xpReward: 210,
-          avatar: '🦇',
-          skillName: '暴風雪球',
-          skillText: '凍結棋盤，造成 40 點傷害。',
+          id: 'monster_frostgiant_1',
+          name: '冰霜巨人',
+          hp: 90,
+          maxHp: 90,
+          goldReward: 180,
+          xpReward: 380,
+          avatar: '🏔️',
+          skillName: '冰河時代',
+          skillText: '凍結整個區域',
           isBoss: false,
           elementWeakness: 'fire'
         }
       },
       {
         levelNum: 3,
-        name: '冰晶王座：洞窟霸主',
+        name: '冰雪之心 - 冰雪皇后',
         monster: {
-          id: 'm_4_3',
-          name: '九頭冰霜巨蛇【魔王】',
-          hp: 1100,
-          maxHp: 1100,
-          goldReward: 450,
-          xpReward: 600,
-          avatar: '🐍',
-          skillName: '分數極寒凝視',
-          skillText: '造成 100 點巨額物理與魔法傷害。小心招架！',
+          id: 'monster_iceQueen_boss',
+          name: '冰雪皇后',
+          hp: 180,
+          maxHp: 180,
+          goldReward: 600,
+          xpReward: 1000,
+          avatar: '👑',
+          skillName: '永恆寒冬',
+          skillText: '極致的冰雪力量',
           isBoss: true,
-          elementWeakness: 'wood'
+          elementWeakness: 'fire'
         }
       }
     ]
   },
   {
     id: 5,
-    name: '第五章：魔法高塔',
-    description: '矗立在雲端的高塔，是魔法研究的最前線！這裡重力與時間被重新定義。',
-    bgGradient: 'from-purple-100 to-fuchsia-200 border-fuchsia-300',
-    textColor: 'text-fuchsia-800',
+    name: '第五章 - 雷鳴山峰',
+    description: '終極挑戰前的考驗，雷電與風暴怪物，考驗邏輯與推理能力。',
+    bgGradient: 'from-yellow-300 to-purple-300',
+    textColor: 'text-purple-900',
     levels: [
       {
         levelNum: 1,
-        name: '圖書館：書卷墨香',
+        name: '小雷怪',
         monster: {
-          id: 'm_5_1',
-          name: '魔法禁忌書狂',
-          hp: 750,
-          maxHp: 750,
-          goldReward: 180,
-          xpReward: 260,
-          avatar: '📖',
-          skillName: '紙張切割',
-          skillText: '召喚銳利指針，造成 50 點傷害。',
+          id: 'monster_thunder_1',
+          name: '小雷怪',
+          hp: 60,
+          maxHp: 60,
+          goldReward: 120,
+          xpReward: 280,
+          avatar: '⚡',
+          skillName: '雷電箭',
+          skillText: '發射雷電',
           isBoss: false,
-          elementWeakness: 'thunder'
+          elementWeakness: 'water'
         }
       },
       {
         levelNum: 2,
-        name: '高塔露臺：元素匯流',
+        name: '風暴精靈',
         monster: {
-          id: 'm_5_2',
-          name: '高塔黑眼巫師',
-          hp: 850,
-          maxHp: 850,
+          id: 'monster_storm_1',
+          name: '風暴精靈',
+          hp: 100,
+          maxHp: 100,
           goldReward: 200,
-          xpReward: 300,
-          avatar: '🧙',
-          skillName: '黑魔法雷擊',
-          skillText: '造成 60 點傷害，並清空玩家的消除魔力！',
+          xpReward: 420,
+          avatar: '🌩️',
+          skillName: '雷暴術',
+          skillText: '召喚雷暴',
           isBoss: false,
-          elementWeakness: 'crystal'
+          elementWeakness: 'wood'
         }
       },
       {
         levelNum: 3,
-        name: '觀星閣：塔頂星空',
+        name: '雷鳴之王 - 雷神',
         monster: {
-          id: 'm_5_3',
-          name: '魔導賢者阿卡斯【魔王】',
-          hp: 1600,
-          maxHp: 1600,
-          goldReward: 600,
-          xpReward: 800,
-          avatar: '🔮',
-          skillName: '星辰湮滅破',
-          skillText: '蓄力一擊造成 140 點毀滅性傷害。答錯將承受極高代價。',
+          id: 'monster_thunderGod_boss',
+          name: '雷神',
+          hp: 200,
+          maxHp: 200,
+          goldReward: 750,
+          xpReward: 1200,
+          avatar: '⚡👹',
+          skillName: '神聖雷鳴',
+          skillText: '天地之力的雷電',
           isBoss: true,
           elementWeakness: 'water'
         }
@@ -308,197 +308,180 @@ export const CHAPTERS: Chapter[] = [
   },
   {
     id: 6,
-    name: '第六章：元素王城',
-    description: '昔日繁榮的魔法核心。元素魔王已用混亂邪惡的數學謎題封印了王城，只有真正的大魔導師能解開它！',
-    bgGradient: 'from-orange-100 to-red-200 border-red-300',
-    textColor: 'text-red-900',
+    name: '第六章 - 元素聖殿',
+    description: '終極之地，集合所有元素之力，面對最強大的敵人，成為真正的數學大魔導師！',
+    bgGradient: 'from-pink-400 via-purple-400 to-indigo-500',
+    textColor: 'text-white',
     levels: [
       {
         levelNum: 1,
-        name: '王城護城河：熔岩守衛',
+        name: '元素守衛',
         monster: {
-          id: 'm_6_1',
-          name: '烈焰熔岩巨人',
-          hp: 1200,
-          maxHp: 1200,
-          goldReward: 250,
+          id: 'monster_guardian_1',
+          name: '元素守衛',
+          hp: 100,
+          maxHp: 100,
+          goldReward: 200,
           xpReward: 400,
-          avatar: '🧌',
-          skillName: '火流星雨',
-          skillText: '召喚熔岩石群，造成 75 點大面積傷害。',
+          avatar: '🛡️',
+          skillName: '元素防禦',
+          skillText: '多重元素防禦',
           isBoss: false,
-          elementWeakness: 'water'
+          elementWeakness: 'crystal'
         }
       },
       {
         levelNum: 2,
-        name: '金鑾大殿：黑影重重',
+        name: '元素化身',
         monster: {
-          id: 'm_6_2',
-          name: '暗影暗魔龍',
-          hp: 1500,
-          maxHp: 1500,
+          id: 'monster_avatar_1',
+          name: '元素化身',
+          hp: 140,
+          maxHp: 140,
           goldReward: 300,
-          xpReward: 500,
-          avatar: '🐉',
-          skillName: '黑焰龍息',
-          skillText: '吐出地獄黑火，扣除學員 90 點生命值。',
+          xpReward: 550,
+          avatar: '✨',
+          skillName: '元素融合',
+          skillText: '所有元素的力量',
           isBoss: false,
           elementWeakness: 'star'
         }
       },
       {
         levelNum: 3,
-        name: '王城最高之巔：終焉之戰',
+        name: '至高無上 - 元素魔王',
         monster: {
-          id: 'm_6_3',
-          name: '混亂元素魔王【終極魔王】',
-          hp: 2500,
-          maxHp: 2500,
-          goldReward: 2000,
+          id: 'monster_elementalKing_boss',
+          name: '元素魔王',
+          hp: 250,
+          maxHp: 250,
+          goldReward: 1000,
           xpReward: 2000,
-          avatar: '😈',
-          skillName: '宇宙幾何大歸零',
-          skillText: '每 4 回合施展滅世魔法，造成 220 點雷霆重擊！解鎖終極全才數學素養考驗！',
+          avatar: '👑✨',
+          skillName: '無盡元素之力',
+          skillText: '宇宙最強的魔法',
           isBoss: true,
-          elementWeakness: 'crystal'
+          elementWeakness: 'star'
         }
       }
     ]
   }
 ];
 
-export const PETS_STORE = [
-  {
-    id: 'pet_dragon',
-    name: '小火龍',
-    element: 'fire' as const,
-    bonusType: 'damage' as const,
-    bonusValue: 1.2, // +20% damage
-    description: '噴射烈火之息！提升三消攻擊力 20%。',
-    cost: 150,
-    avatar: '🐲',
-    unlocked: false
-  },
-  {
-    id: 'pet_spirit',
-    name: '水精靈',
-    element: 'water' as const,
-    bonusType: 'mana' as const,
-    bonusValue: 1.5, // +50% mana from correct answer
-    description: '水幕守護。答對問題時獲得的魔力上限與初始值大幅提高 50%。',
-    cost: 200,
-    avatar: '🧜‍♀️',
-    unlocked: false
-  },
+export const PETS_STORE: Pet[] = [
   {
     id: 'pet_treant',
-    name: '年幼樹精',
-    element: 'wood' as const,
-    bonusType: 'gold' as const,
-    bonusValue: 1.3, // +30% gold reward
-    description: '大地招財。關卡結束後獲得的金金金幣額外獎勵 30%。',
-    cost: 100,
-    avatar: '👶',
-    unlocked: false
-  },
-  {
-    id: 'pet_thunderbird',
-    name: '雷光角鳥',
-    element: 'thunder' as const,
-    bonusType: 'xp' as const,
-    bonusValue: 1.25, // +25% XP reward
-    description: '雷霆歷練。關卡獲勝獲得的冒險經驗值加成 25%。',
-    cost: 120,
-    avatar: '🦅',
-    unlocked: false
-  },
-  {
-    id: 'pet_unicorn',
-    name: '獨角獸',
-    element: 'crystal' as const,
-    bonusType: 'damage' as const,
-    bonusValue: 1.15, // +15% damage and rainbow chance
-    description: '神聖獨角。冒險攻擊力加成 15%，水晶和星光消除更強！',
-    cost: 300,
-    avatar: '🦄',
-    unlocked: false
+    name: '護林樹人',
+    element: 'wood',
+    bonusType: 'xp',
+    bonusValue: 1.15,
+    description: '穩定提升經驗值 +15%',
+    cost: 0,
+    unlocked: true,
+    avatar: '🌲'
   },
   {
     id: 'pet_phoenix',
-    name: '不死鳳凰',
-    element: 'star' as const,
-    bonusType: 'damage' as const,
-    bonusValue: 1.35, // +35% damage
-    description: '涅槃重火。星光高華！技能與三消輸出大幅暴增 35%！',
+    name: '鳳凰',
+    element: 'fire',
+    bonusType: 'damage',
+    bonusValue: 1.25,
+    description: '提升戰鬥傷害 +25%，火焰元素克制',
     cost: 500,
-    avatar: '✨',
-    unlocked: false
+    unlocked: false,
+    avatar: '🔥'
+  },
+  {
+    id: 'pet_krakken',
+    name: '深海克拉肯',
+    element: 'water',
+    bonusType: 'mana',
+    bonusValue: 35,
+    description: '每回合額外獲得 +35 法力值',
+    cost: 600,
+    unlocked: false,
+    avatar: '🌊'
+  },
+  {
+    id: 'pet_thunderbird',
+    name: '雷鳥',
+    element: 'thunder',
+    bonusType: 'gold',
+    bonusValue: 1.2,
+    description: '提升金幣掉落 +20%',
+    cost: 450,
+    unlocked: false,
+    avatar: '⚡'
+  },
+  {
+    id: 'pet_crystal_golem',
+    name: '水晶石魔像',
+    element: 'crystal',
+    bonusType: 'xp',
+    bonusValue: 1.3,
+    description: '經驗值提升 +30%，罕見寵物',
+    cost: 800,
+    unlocked: false,
+    avatar: '💎'
+  },
+  {
+    id: 'pet_star_dragon',
+    name: '星光龍',
+    element: 'star',
+    bonusType: 'damage',
+    bonusValue: 1.4,
+    description: '最強寵物，傷害提升 +40%',
+    cost: 1200,
+    unlocked: false,
+    avatar: '⭐'
   }
 ];
 
-export const DEFAULT_ACHIEVEMENTS = [
+export const DEFAULT_ACHIEVEMENTS: Achievement[] = [
   {
     id: 'ach_novice',
     title: '初級學徒',
-    description: '初入魔法修行，答對第一道數學題。',
-    requirement: '答對 1 題數學題',
-    icon: '🏅',
+    description: '完成第一次戰鬥',
+    requirement: '贏得 1 場戰鬥',
+    icon: '🎖️',
     progressMax: 1,
-    currentProgress: 0
-  },
-  {
-    id: 'ach_calc',
-    title: '計算高手',
-    description: '心算能力卓越，累計答對 15 道題目。',
-    requirement: '答對 15 題數學題',
-    icon: '🏅',
-    progressMax: 15,
-    currentProgress: 0
-  },
-  {
-    id: 'ach_master',
-    title: '百題達人',
-    description: '題海無涯，修行勤奮！累計答對 100 道題目。',
-    requirement: '答對 100 題數學題',
-    icon: '🏆',
-    progressMax: 100,
-    currentProgress: 0
-  },
-  {
-    id: 'ach_match',
-    title: '三消大師',
-    description: '一指成消！在一場遊戲中達成 4 連消或 5 連消 5 次。',
-    requirement: '達成特殊相消（4/5消）5 次',
-    icon: '💎',
-    progressMax: 5,
-    currentProgress: 0
-  },
-  {
-    id: 'ach_logic',
-    title: '邏輯專家',
-    description: '完成邏輯推理或素養題主題關卡 3 次。',
-    requirement: '答對邏輯推理或素養題 5 題',
-    icon: '👁️‍🗨️',
-    progressMax: 5,
     currentProgress: 0
   },
   {
     id: 'ach_prof',
-    title: '魔法教授',
-    description: '等級達到第 10 等以上，學識淵博。',
-    requirement: '學員等級達 10 等',
-    icon: '🎓',
-    progressMax: 10,
-    currentProgress: 1
+    title: '進階法師',
+    description: '升級到 6 級',
+    requirement: '達到等級 6',
+    icon: '🔮',
+    progressMax: 6,
+    currentProgress: 0
   },
   {
     id: 'ach_archmage',
     title: '數學大魔導師',
-    description: '成功擊敗第六章終極魔王，拯救元素魔法王國！',
-    requirement: '通關第六章王城核心',
-    icon: '🌟',
+    description: '完成所有 6 章節',
+    requirement: '征服元素聖殿',
+    icon: '👑',
     progressMax: 1,
+    currentProgress: 0,
+    unlockedAt: undefined
+  },
+  {
+    id: 'ach_calc',
+    title: '計算高手',
+    description: '正確回答 50 道題目',
+    requirement: '累計 50 道正確答題',
+    icon: '🧮',
+    progressMax: 50,
+    currentProgress: 0
+  },
+  {
+    id: 'ach_master',
+    title: '知識大師',
+    description: '正確回答 100 道題目',
+    requirement: '累計 100 道正確答題',
+    icon: '📚',
+    progressMax: 100,
     currentProgress: 0
   }
 ];
